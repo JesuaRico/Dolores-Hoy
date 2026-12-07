@@ -33,34 +33,41 @@ samples, guidance on mobile development, and a full API reference.
 ![r2_verde](Capturas/r2_verde.png)
 
 ## Ronda 3
-### Captura 4
+### R3_Rojo
 ![r3_rojo](Capturas/r3_rojo.png)
+### R3_Verde
 ![r3_verde](Capturas/r3_verde.png)
 
 ## Ronda 4
-### Captura 
+### R4_Rojo
 ![r4_rojo](Capturas/r4_rojo.png)
+### R4_Verde
 ![r4_verde](Capturas/r4_verde.png)
 
 ## Ronda 5
-### Captura 2
+### R5_Rojo
 ![r5_rojo](Capturas/r5_rojo.png)
+### R5_Verde
 ![r5_verde](Capturas/r5_verde.png)
 
 ## Ronda 6
-### Captura 2
+### R6_Rojo
 ![r6_rojo](Capturas/r6_rojo.png)
+### R6_Verde
 ![r6_verde](Capturas/r6_verde.png)
 
 ## Ronda 7
-### Captura 2
+### R7_Rojo
 ![r7_rojo](Capturas/r7_rojo.png)
+### R7_Verde
 ![r7_verde](Capturas/r7_verde.png)
 
 ## Ronda 8
-### Captura 2
+### R8_Rojo
 ![r8_rojo](Capturas/r8_rojo.png)
+### R8_Verde
 ![r8_verde](Capturas/r8_verde.png)
 
 ## Ronda 9
+### R9_Verde
 ![r9_verde](Capturas/r9_verde.png)
